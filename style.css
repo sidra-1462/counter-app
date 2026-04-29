@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(191, 219, 209);
+}
+
+
+.main{
+    background-color: rgb(218, 243, 255);
+    width: 300px;
+    border-radius: 5px;
+    border:none;
+    box-shadow: 3px 3px 3px  3px rgb(232, 249, 255);
+    padding: 39px;
+    height: 190px;
+    
+}
+.container{
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+   margin-top: 160px;
+   width: fit-content;
+    border:none;
+    margin-left: 490px;
+}
+#counter{
+  font-size:34px;
+  font-weight: bold;
+}
+#plus{
+    background-color: green;
+    padding: 8px 8px 8px 8px ;
+    border-radius: 3px;
+    border: none;
+    text-align: center;
+    height: 40px;
+    width: 40px;
+}
+#minus{
+    background-color: red;
+    padding: 8px 8px 8px 8px ;
+    border-radius: 3px;
+    border: none;
+height: 40px;
+    width: 40px;
+}
